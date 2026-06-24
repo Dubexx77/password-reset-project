@@ -1,0 +1,10 @@
+# Ignore the virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore local test emails and OS junk
+sent_emails/
+.DS_Store
+Thumbs.db
